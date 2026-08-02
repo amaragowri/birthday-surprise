@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday ❤️</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+    <div id="confetti-container"></div>
+    <div id="fireworks-container"></div>
+    <div class="balloons">
+
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+
+</div>
+
+<div class="hearts">
+    <span>❤️</span>
+    <span>💖</span>
+    <span>💕</span>
+    <span>❤️</span>
+    <span>💗</span>
+</div>
+    <!-- Loading Screen -->
+    <!-- <div id="loading">
+
+    <div class="loader-content">
+
+        <div class="gift-icon">
+            🎁
+        </div>
+
+        <h1>Preparing Your Surprise...</h1>
+
+        <div class="progress-container">
+
+            <div class="progress-bar" id="progressBar"></div>
+
+        </div>
+
+        <p id="progressText">0%</p>
+
+    </div>
+
+</div> -->
+<!-- Premium Loading Screen -->
+
+<div id="loading">
+
+    <canvas id="heartCanvas"></canvas>
+
+    <div id="loadingText">
+
+        <h1>Happy Birthday ❤️</h1>
+
+        <h2>Pandu</h2>
+
+    </div>
+
+</div>
+
+    <!-- Gift Screen -->
+
+<!-- Gift Screen -->
+
+<section id="gift-section" class="hidden">
+
+    <div class="gift-container">
+
+        <div class="gift-box">
+            🎁
+        </div>
+
+        <h1>A Special Gift Is Waiting For You</h1>
+
+        <p>Tap the gift to begin your birthday surprise ❤️</p>
+
+        <button id="openGift">
+
+            Open Your Gift
+
+        </button>
+
+    </div>
+
+</section>
+
+
+    <!-- Birthday Screen -->
+    <section id="birthday-section" class="hidden">
+
+    <div class="birthday-card">
+
+        <h1>🎂 Happy Birthday 🎂</h1>
+
+        <h2>❤️ Pandu ❤️</h2>
+        <p class="subtitle">
+            Made With Love, Especially For You ❤️
+        </p>
+
+        <img
+            id="slideshow"
+            src="assets/images/photo1.jpg"
+            alt="Birthday Photo">
+
+        <div id="wishText"></div>
+
+    </div>
+
+</section>
+<!-- Cake Section -->
+
+<section id="cake-section" class="hidden">
+
+    <div class="cake-card">
+
+        <h1>🎂 Happy Birthday Pandu ❤️</h1>
+
+        <p>It's Time To Cut The Cake!</p>
+
+        <img
+            id="cakeImage"
+            src="assets/images/cake.png"
+            alt="Birthday Cake">
+
+        <button id="cutCake">
+
+            🎂 Cut The Cake
+
+        </button>
+
+    </div>
+
+</section>
+<!-- Wishes Section -->
+
+<section id="wishes-section" class="hidden">
+
+    <div class="wish-card">
+
+        <h1>❤️ For My Dear Pandu ❤️</h1>
+
+        <p class="wish-message">
+
+            Wishing You A Very Very Happy Birthday! 🎉<br><br>
+
+            May Your Smile Never Fade 😊<br><br>
+
+            May All Your Dreams Come True ✨<br><br>
+
+            Stay Happy... Stay Blessed... ❤️<br><br>
+
+            Love You So Much ❤️
+
+        </p>
+
+    </div>
+
+</section>
+
+<section id="memory-section" class="hidden">
+
+    <h1 class="memory-title">❤️ Our Beautiful Memories ❤️</h1>
+
+    <div id="memoryGrid"></div>
+
+</section>
+<audio id="birthdayMusic" loop>
+    <source src="assets/music/birthday.mp3" type="audio/mpeg">
+</audio>
+
+<!-- <script src="script.js"></script> -->
+<script src="js/loading.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

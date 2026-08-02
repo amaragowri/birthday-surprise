@@ -1,0 +1,939 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ff4e8a,#6c63ff);
+    height:100vh;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#fff;
+    text-align:center;
+}
+
+#wishText{
+
+    width:80%;
+
+    max-width:700px;
+
+    margin:25px auto;
+
+    line-height:2;
+
+    font-size:22px;
+
+    font-weight:500;
+
+    white-space:pre-line;
+
+}
+
+/* Hidden Sections */
+
+.hidden{
+    display:none !important;
+}
+
+/* Loading Screen */
+
+/* ===========================
+   Premium Loading Screen
+=========================== */
+
+#loading{
+
+    position: fixed;
+    inset: 0;
+
+    background: linear-gradient(
+        135deg,
+        #4b0082,
+        #6a0dad,
+        #2b1055,
+        #12001f
+    );
+
+    overflow: hidden;
+
+    z-index: 99999;
+}
+
+#heartCanvas{
+
+    position:absolute;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+}
+
+#loadingText{
+
+    position:absolute;
+
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    text-align:center;
+
+    opacity:0;
+
+    transition:1.5s ease;
+
+    z-index:10;
+
+}
+
+#loadingText h1{
+
+    color:#ff5fa2;
+
+    font-size:58px;
+
+    text-shadow:
+        0 0 15px #ff5fa2,
+        0 0 40px #ff5fa2;
+
+}
+
+#loadingText h2{
+
+    color:white;
+
+    font-size:34px;
+
+    letter-spacing:5px;
+
+    margin-top:10px;
+
+}
+
+/* Gift Screen */
+#gift-section{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    width:100%;
+    height:100vh;
+}
+
+.gift-container{
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:20px;
+}
+
+.gift-box{
+
+    font-size:140px;
+    cursor:pointer;
+    animation:giftBounce 2s infinite;
+    transition:.4s;
+}
+
+.gift-box:hover{
+
+    transform:scale(1.15) rotate(-5deg);
+}
+
+#gift-section h1{
+
+    font-size:40px;
+    margin-top:10px;
+}
+
+#gift-section p{
+
+    font-size:18px;
+    opacity:.9;
+}
+
+#openGift{
+
+    margin-top:15px;
+    padding:16px 40px;
+    border:none;
+    border-radius:40px;
+    background:#ff4d88;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#openGift:hover{
+
+    transform:scale(1.08);
+}
+
+@keyframes giftBounce{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-18px);
+
+}
+
+}
+
+
+#openGift{
+
+    padding:15px 35px;
+    border:none;
+    border-radius:40px;
+    cursor:pointer;
+    background:#fff;
+    color:#ff4081;
+    font-size:18px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+#openGift:hover{
+
+    transform:scale(1.08);
+} */
+
+/* Birthday Section */
+
+#birthday-section h1{
+
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+#birthday-section{
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    width:100%;
+    height:100vh;
+
+}
+
+.birthday-card{
+
+    width:90%;
+    max-width:780px;
+
+    padding:35px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+
+    box-shadow:0 15px 45px rgba(0,0,0,.35);
+
+    text-align:center;
+
+}
+.birthday-card h1{
+
+    font-size:48px;
+
+    margin-bottom:10px;
+
+    color:#fff;
+
+}
+
+.birthday-card h2{
+
+    font-size:34px;
+
+    color:#ffe082;
+
+    margin-bottom:12px;
+
+}
+
+.subtitle{
+
+    font-size:18px;
+
+    opacity:.9;
+
+    margin-bottom:25px;
+
+}
+
+#slideshow{
+
+    width:380px;
+    height:500px;
+
+    object-fit:cover;
+
+    border-radius:24px;
+
+    border:8px solid rgba(255,255,255,.8);
+
+    box-shadow:
+        0 20px 45px rgba(0,0,0,.45),
+        0 0 30px rgba(255,255,255,.15);
+
+    margin:30px auto;
+
+    display:block;
+
+    opacity:1;
+
+    transform:scale(1);
+
+    transition:
+        opacity .8s ease,
+        transform .8s ease,
+        box-shadow .5s;
+
+}
+
+#wishText{
+
+    margin-top:25px;
+
+    max-width:700px;
+
+    margin-left:auto;
+
+    margin-right:auto;
+
+    font-size:20px;
+
+    line-height:1.8;
+
+    color:white;
+
+    white-space:pre-line;
+
+}
+/* Birthday Photo */
+
+#slideshow{
+
+    width:300px;
+    height:350px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    margin-top:30px;
+}
+/* Floating Animation */
+
+@keyframes float{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-15px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
+
+/* ===========================
+   Flying Balloons
+=========================== */
+
+.balloons{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+}
+
+.balloons span{
+
+    position:absolute;
+
+    bottom:-150px;
+
+    width:60px;
+    height:80px;
+
+    border-radius:50%;
+
+    animation:balloonsUp 12s linear infinite;
+
+    opacity:.8;
+
+}
+
+/* Colors */
+
+.balloons span:nth-child(1){
+
+left:8%;
+background:#ff4d6d;
+animation-delay:0s;
+
+}
+
+.balloons span:nth-child(2){
+
+left:20%;
+background:#ffbe0b;
+animation-delay:2s;
+
+}
+
+.balloons span:nth-child(3){
+
+left:35%;
+background:#8338ec;
+animation-delay:4s;
+
+}
+
+.balloons span:nth-child(4){
+
+left:50%;
+background:#3a86ff;
+animation-delay:1s;
+
+}
+
+.balloons span:nth-child(5){
+
+left:65%;
+background:#06d6a0;
+animation-delay:3s;
+
+}
+
+.balloons span:nth-child(6){
+
+left:78%;
+background:#ff006e;
+animation-delay:5s;
+
+}
+
+.balloons span:nth-child(7){
+
+left:90%;
+background:#fb5607;
+animation-delay:2s;
+
+}
+
+.balloons span:nth-child(8){
+
+left:96%;
+background:#9ef01a;
+animation-delay:6s;
+
+}
+
+@keyframes balloonsUp{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+100%{
+
+transform:translateY(-120vh);
+
+}
+
+}
+.balloons span::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:35px;
+    height:60px;
+
+    left:50%;
+    top:75px;
+
+    transform:translateX(-50%);
+
+    border-left:2px solid #ffffff;
+
+    border-bottom-left-radius:40px;
+
+    animation:stringSwing 3s ease-in-out infinite;
+
+}
+@keyframes stringSwing{
+
+    0%{
+        transform:translateX(-50%) rotate(-6deg);
+    }
+
+    50%{
+        transform:translateX(-50%) rotate(6deg);
+    }
+
+    100%{
+        transform:translateX(-50%) rotate(-6deg);
+    }
+
+}
+
+.hearts{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    overflow:hidden;
+}
+
+.hearts span{
+    position:absolute;
+    bottom:-50px;
+    font-size:28px;
+    animation:heartFloat 10s linear infinite;
+}
+
+.hearts span:nth-child(1){left:15%; animation-delay:0s;}
+.hearts span:nth-child(2){left:35%; animation-delay:2s;}
+.hearts span:nth-child(3){left:55%; animation-delay:4s;}
+.hearts span:nth-child(4){left:75%; animation-delay:1s;}
+.hearts span:nth-child(5){left:90%; animation-delay:3s;}
+
+@keyframes heartFloat{
+    0%{
+        transform:translateY(0) rotate(0deg);
+        opacity:0;
+    }
+
+    10%{
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(-120vh) rotate(360deg);
+        opacity:0;
+    }
+}
+/* ==========================
+   Floating Hearts
+========================== */
+
+.hearts-container{
+
+    position:fixed;
+    inset:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+    z-index:0;
+
+}
+
+.hearts-container span{
+
+    position:absolute;
+
+    bottom:-60px;
+
+    font-size:28px;
+
+    opacity:.75;
+
+    animation:heartFloat 12s linear infinite;
+
+}
+
+.hearts-container span:nth-child(1){left:5%;animation-delay:0s;}
+.hearts-container span:nth-child(2){left:18%;animation-delay:2s;}
+.hearts-container span:nth-child(3){left:30%;animation-delay:5s;}
+.hearts-container span:nth-child(4){left:45%;animation-delay:1s;}
+.hearts-container span:nth-child(5){left:60%;animation-delay:3s;}
+.hearts-container span:nth-child(6){left:72%;animation-delay:6s;}
+.hearts-container span:nth-child(7){left:85%;animation-delay:4s;}
+.hearts-container span:nth-child(8){left:95%;animation-delay:7s;}
+
+@keyframes heartFloat{
+
+0%{
+
+transform:translateY(0) scale(.6);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:.8;
+
+}
+
+100%{
+
+transform:translateY(-120vh) scale(1.3) rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+/* ===========================
+   Cake Section
+=========================== */
+
+#cake-section{
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:30px;
+
+}
+
+.cake-card{
+
+    width:90%;
+    max-width:700px;
+
+    padding:35px;
+
+    text-align:center;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:25px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.35);
+
+}
+
+#cakeImage{
+
+    width:300px;
+
+    margin:25px auto;
+
+    display:block;
+
+}
+
+#cutCake{
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:40px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    background:#ff4d88;
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+#cutCake:hover{
+
+    transform:scale(1.05);
+
+}
+/* ===========================
+   Wishes Section
+=========================== */
+
+#wishes-section{
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:30px;
+
+}
+
+.wish-card{
+
+    width:90%;
+    max-width:700px;
+
+    padding:40px;
+
+    text-align:center;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:25px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.35);
+
+}
+
+.wish-card h1{
+
+    margin-bottom:30px;
+
+    font-size:42px;
+
+}
+
+.wish-message{
+
+    font-size:22px;
+
+    line-height:2;
+
+    color:white;
+
+}
+
+/* ===========================
+   Confetti
+=========================== */
+
+#confetti-container{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100%;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:9999;
+
+}
+
+.confetti{
+
+    position:absolute;
+
+    width:10px;
+
+    height:10px;
+
+    border-radius:50%;
+
+    animation:fall 3s linear forwards;
+
+}
+
+@keyframes fall{
+
+    0%{
+
+        transform:translateY(-50px) rotate(0deg);
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        transform:translateY(110vh) rotate(720deg);
+
+        opacity:0;
+
+    }
+
+}
+/* ===========================
+   Fireworks
+=========================== */
+
+#fireworks-container{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100%;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:9998;
+
+}
+
+.firework{
+
+    position:absolute;
+
+    width:8px;
+
+    height:8px;
+
+    border-radius:50%;
+
+    animation:explode 1.5s ease-out forwards;
+
+}
+
+@keyframes explode{
+
+    0%{
+
+        transform:scale(0);
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        transform:scale(18);
+
+        opacity:0;
+
+    }
+
+}
+
+#memory-section{
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    width:100%;
+    height:100vh;
+
+}
+
+#memoryPhoto{
+
+    width:320px;
+    height:420px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    box-shadow:0 0 25px rgba(255,255,255,.4);
+
+    transition:1s;
+
+}
+#memory-section{
+    width:100%;
+    min-height:100vh;
+    background:#111;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+.memory-title{
+    color:white;
+    margin-bottom:25px;
+    text-align:center;
+    font-size:40px;
+}
+
+#memoryGrid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,170px);
+
+    gap:18px;
+
+}
+
+.memory-photo{
+
+    width:170px;
+
+    height:220px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    opacity:0;
+
+    transform:scale(.5);
+
+    transition:.8s;
+
+    box-shadow:0 0 20px rgba(255,255,255,.3);
+
+}
+
+.memory-photo.show{
+
+    opacity:1;
+
+    transform:scale(1);
+
+}
